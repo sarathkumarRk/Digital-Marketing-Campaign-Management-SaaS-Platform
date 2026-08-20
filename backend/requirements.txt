@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+pymysql
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic-settings
+pydantic[email]
+python-multipart
+httpx
+stripe
+cloudinary
+sendgrid
